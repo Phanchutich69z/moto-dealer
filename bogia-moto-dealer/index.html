@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bố Già Moto Dealer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>BỐ GIÀ MOTO DEALER</h1>
+
+    <nav>
+        <a href="index.html">Trang Chủ</a>
+        <a href="login.html">Đăng Nhập</a>
+        <a href="register.html">Đăng Ký</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+
+     <div class="hero-video-bg">
+        <video autoplay muted loop playsinline>
+            <source src="video/video.jpg" type="video/mp4">
+        </video>
+    </div>
+    <!-- TEXT CŨ (GIỮ NGUYÊN) -->
+    <div class="hero-text">
+        <h2>Đam Mê Tốc Độ - Khẳng Định Đẳng Cấp</h2>
+        <p>Siêu mô tô đỉnh cao thế giới</p>
+    </div>
+
+    <!-- 🔥 CHỈ THÊM VIDEO PHỤ (KHÔNG SỬA GÌ) -->
+    <div class="hero-extra-video">
+        <video autoplay muted loop playsinline>
+            <source src="videos/h2r-intro.mp4" type="video/mp4">
+        </video>
+    </div>
+
+</section>
+
+<!-- ABOUT -->
+<section class="about">
+    <h2>Giới Thiệu</h2>
+    <p>Bố Già Moto Dealer chuyên cung cấp moto phân khối lớn cao cấp.</p>
+</section>
+
+<!-- BIKES -->
+<section class="bikes">
+
+    <div class="bike-card">
+        <img src="image/h2rz.jpg">
+        <h3>Kawasaki Ninja H2R</h3>
+        <p>3.500.000.000 VNĐ</p>
+        <button onclick="showDetail('h2r')">Chi Tiết</button>
+        <a class="buy-btn" href="https://docs.google.com/forms/d/1aAnr2QOrd0OS5M70S1WhFbfriv0cvmYfFmdzXLzxkmQ/viewform" target="_blank">Mua Xe</a>
+    </div>
+
+    <div class="bike-card">
+        <img src="image/420RR.jpg">
+        <h3>MTT 420RR Turbine</h3>
+        <p>4.800.000.000 VNĐ</p>
+        <button onclick="showDetail('mtt')">Chi Tiết</button>
+        <a class="buy-btn" href="#">Mua Xe</a>
+    </div>
+
+    <div class="bike-card">
+        <img src="image/Dodge.jpg">
+        <h3>Dodge Tomahawk</h3>
+        <p>6.000.000.000 VNĐ</p>
+        <button onclick="showDetail('tomahawk')">Chi Tiết</button>
+        <a class="buy-btn" href="#">Mua Xe</a>
+    </div>
+
+    <div class="bike-card">
+        <img src="image/V4S.jpg">
+        <h3>Ducati Panigale V4 S</h3>
+        <p>1.800.000.000 VNĐ</p>
+        <button onclick="showDetail('panigale')">Chi Tiết</button>
+        <a class="buy-btn" href="#">Mua Xe</a>
+    </div>
+
+    <div class="bike-card">
+        <img src="image/RSV4.jpg">
+        <h3>Aprilia RSV4</h3>
+        <p>1.600.000.000 VNĐ</p>
+        <button onclick="showDetail('rsv4')">Chi Tiết</button>
+        <a class="buy-btn" href="#">Mua Xe</a>
+    </div>
+
+    <div class="bike-card">
+        <img src="image/420RR.jpg">
+        <h3>Honda Fireblade SP</h3>
+        <p>1.500.000.000 VNĐ</p>
+        <button onclick="showDetail('fireblade')">Chi Tiết</button>
+        <a class="buy-btn" href="#">Mua Xe</a>
+    </div>
+
+    <div class="bike-card">
+        <img src="image/thor.jpg">
+        <h3>Lightning LS-218</h3>
+        <p>2.000.000.000 VNĐ</p>
+        <button onclick="showDetail('ls218')">Chi Tiết</button>
+        <a class="buy-btn" href="#">Mua Xe</a>
+    </div>
+
+    <div class="bike-card">
+        <img src="image/SUZUKI.jpg">
+        <h3>Suzuki Hayabusa</h3>
+        <p>850.000.000 VNĐ</p>
+        <button onclick="showDetail('hayabusa')">Chi Tiết</button>
+        <a class="buy-btn" href="#">Mua Xe</a>
+    </div>
+
+    <div class="bike-card">
+        <img src="image/10R.jpg">
+        <h3>Kawasaki ZX-10R</h3>
+        <p>1.100.000.000 VNĐ</p>
+        <button onclick="showDetail('zx10r')">Chi Tiết</button>
+        <a class="buy-btn" href="#">Mua Xe</a>
+    </div>
+
+    <div class="bike-card">
+        <img src="image/BMW.jpg">
+        <h3>BMW S1000RR</h3>
+        <p>1.200.000.000 VNĐ</p>
+        <button onclick="showDetail('bmw')">Chi Tiết</button>
+        <a class="buy-btn" href="#">Mua Xe</a>
+    </div>
+
+</section>
+
+<!-- DETAIL BOX -->
+<div id="detailBox" class="detail-box"></div>
+
+<!-- CHAT -->
+<section class="chatbox">
+    <h2>Tư Vấn Khách Hàng</h2>
+
+    <div class="chat-area">
+        <p>Xin chào 👋</p>
+    </div>
+
+    <input type="text" placeholder="Nhập tin nhắn...">
+    <button>Gửi</button>
+</section>
+
+<footer>
+    <h2>"Không Dành Cho Số Đông — Chỉ Dành Cho Kẻ Dẫn Đầu."</h2>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
